@@ -1,23 +1,11 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
- </head>
- <body>
-    <nav class="navbar">
-        <div class="logo"><img src="imagespetra.jpg" alt="Logo"></div>
-        <ul class="nav-list">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-
-    </nav>
-
-
+    
     <style>
         .navbar {
             display: flex;
@@ -28,9 +16,9 @@
         }
 
         .logo img {
-           width: 90px;
-           border-radius: 50%;
-           height: auto;
+            width: 90px;
+            border-radius: 50%;
+            height: auto;
         }
 
         .nav-list {
@@ -58,60 +46,93 @@
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-             
+
         }
 
-        .card1, .card2, .card3, .card4, .card5, .card6 {
+        .card1,
+        .card2,
+        .card3,
+        .card4,
+        .card5,
+        .card6 {
             background-color: #ae0707;
-            
- width: 40%;
- display: flex;
- flex-direction: column;
-    align-items: center;
-    justify-content: center;
- padding: 20px ;
- height: 200px;
+
+            width: 40%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            height: 200px;
         }
-      
-    .layout {
-    display: flex;
-    
-}
-.main-content {
-    flex: 3;
-    padding: 20px;
-    background-color: #aa4444;
-}
-.sidebar {
-    flex: 1;
-    padding: 20px;
-    background-color: #470000a5;
-}
-    
-    
+
+        .layout {
+            display: flex;
+
+        }
+
+        .main-content {
+            flex: 3;
+            padding: 20px;
+            background-color: #aa4444;
+        }
+
+        .sidebar {
+            flex: 1;
+            padding: 20px;
+            background-color: #470000a5;
+        }
     </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><img src="imagespetra.jpg" alt="Logo"></div>
+        <ul class="nav-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </nav>
 
 
-<div class="card">
-    <div class="card1"><img src="imagespetra.jpg" alt="Card 1"><p>Card 1</p></div>
-    <div class="card2"><img src="imagespetra.jpg" alt="Card 2"><p>Card 2</p></div>
-    <div class="card3"><img src="imagespetra.jpg" alt="Card 3"><p>Card 3</p></div>
-    <div class="card4"><img src="imagespetra.jpg" alt="Card 4"><p>Card 4</p></div>
-    <div class="card5"><img src="imagespetra.jpg" alt="Card 5"><p>Card 5</p></div>
-    <div class="card6"><img src="imagespetra.jpg" alt="Card 6"><p>Card 6</p></div>
-</div>
+
+
+    <div class="card">
+        <div class="card1"><img src="imagespetra.jpg" alt="Card 1">
+            <p>Card 1</p>
+        </div>
+        <div class="card2"><img src="imagespetra.jpg" alt="Card 2">
+            <p>Card 2</p>
+        </div>
+        <div class="card3"><img src="imagespetra.jpg" alt="Card 3">
+            <p>Card 3</p>
+        </div>
+        <div class="card4"><img src="imagespetra.jpg" alt="Card 4">
+            <p>Card 4</p>
+        </div>
+        <div class="card5"><img src="imagespetra.jpg" alt="Card 5">
+            <p>Card 5</p>
+        </div>
+        <div class="card6"><img src="imagespetra.jpg" alt="Card 6">
+            <p>Card 6</p>
+        </div>
+    </div>
 
 
 
-<div class="layout">
-    <main class="main-content">
-        <h1>Main Content</h1>
-        <p>This is the main content area.</p>
-    </main>
-    <aside class="sidebar">
-        <h2>Sidebar</h2>
-        <p>This is the sidebar content.</p>
-    </aside>
-</div>
- </body>
- </html>
+    <div class="layout">
+        <main class="main-content">
+            <h1>Main Content</h1>
+            <p>This is the main content area.</p>
+        </main>
+        <aside class="sidebar">
+            <h2>Sidebar</h2>
+            <p>This is the sidebar content.</p>
+        </aside>
+    </div>
+</body>
+
+</html>
